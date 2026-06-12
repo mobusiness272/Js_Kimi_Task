@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo List - Task 6</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 50px auto; padding: 20px; }
+    .todo-item { display: flex; align-items: center; gap: 10px; padding: 10px; border: 1px solid #ddd; margin: 5px 0; border-radius: 5px; }
+    .todo-text { flex: 1; }
+    .completed { text-decoration: line-through; color: #888; }
+    .toggle-btn, .delete-btn { padding: 5px 10px; cursor: pointer; }
+    .delete-btn { background: #ff4444; color: white; border: none; border-radius: 3px; }
+    .toggle-btn { background: #4CAF50; color: white; border: none; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <h1>📝 Todo List</h1>
+  <div id="todo-container"></div>
+
+  <script src="solution.js"></script>
+  <script>
+    // Test data - جرب functions هنا
+    const todos = [
+      { id: 1, text: "تعلم JavaScript", completed: false },
+      { id: 2, text: "حل التاسكات", completed: true },
+      { id: 3, text: "ارفع على GitHub", completed: false }
+    ];
+
+    const container = document.getElementById('todo-container');
+    renderTodoList(container, todos);
+  </script>
+</body>
+</html>
